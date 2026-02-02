@@ -1,0 +1,3880 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_c52c6dcfe12e92065158a357338e52f2 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_c52c6dcfe12e92065158a357338e52f2" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_c52c6dcfe12e92065158a357338e52f2 = L.map(
+                "map_c52c6dcfe12e92065158a357338e52f2",
+                {
+                    center: [35.925827962285716, 139.20355456857143],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 15,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_67b99eb91061e5c0e213c7c7a8f57888 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var marker_d992e3a576f98c3a0f5559bfc7c6d4b8 = L.marker(
+                [35.68714, 139.82123],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_187162e39550c19ab10092964739d3da = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c5aff4fa90fbe89be455a839c4523726 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_f02be6c2e3c27de2cc01dc38f3d63ec2 = $(`<div id="html_f02be6c2e3c27de2cc01dc38f3d63ec2" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>科学技術に関する学舎がある</b><br>         <i>投稿者: テスト</i><br>         タグ: 史跡A（観光名所級）     </div>     </div>`)[0];
+                popup_c5aff4fa90fbe89be455a839c4523726.setContent(html_f02be6c2e3c27de2cc01dc38f3d63ec2);
+            
+        
+
+        marker_d992e3a576f98c3a0f5559bfc7c6d4b8.bindPopup(popup_c5aff4fa90fbe89be455a839c4523726)
+        ;
+
+        
+    
+    
+            marker_d992e3a576f98c3a0f5559bfc7c6d4b8.bindTooltip(
+                `<div>
+                     科学技術に関する学舎がある...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+            var marker_e7856fd949bd4cf7f2fd4eff87933db6 = L.marker(
+                [35.68672, 139.82079],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_4e52689f82a6d1400734832479343781 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a778348ee91c43916b98204ab4c08ea8 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_725f39a693e6d7a2f347c38af1c55301 = $(`<div id="html_725f39a693e6d7a2f347c38af1c55301" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>東京人造肥料会社跡石碑</b><br>         <i>投稿者: かねこ</i><br>         タグ: 史跡B（上記以外）     </div>     </div>`)[0];
+                popup_a778348ee91c43916b98204ab4c08ea8.setContent(html_725f39a693e6d7a2f347c38af1c55301);
+            
+        
+
+        marker_e7856fd949bd4cf7f2fd4eff87933db6.bindPopup(popup_a778348ee91c43916b98204ab4c08ea8)
+        ;
+
+        
+    
+    
+            marker_e7856fd949bd4cf7f2fd4eff87933db6.bindTooltip(
+                `<div>
+                     東京人造肥料会社跡石碑...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+            var marker_2044cdc3e8fffd305408d81b969151c5 = L.marker(
+                [35.68879, 139.81711],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_ee2a5eaefa2fc9c780533c228c622aec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cd8e300929dab6b8eb167418693bf4f1 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_e34a4efda5abba432604638e8160dfa4 = $(`<div id="html_e34a4efda5abba432604638e8160dfa4" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>猿江材木蔵跡地</b><br>         <i>投稿者: ふじた</i><br>         タグ: 史跡B（上記以外）     </div>     </div>`)[0];
+                popup_cd8e300929dab6b8eb167418693bf4f1.setContent(html_e34a4efda5abba432604638e8160dfa4);
+            
+        
+
+        marker_2044cdc3e8fffd305408d81b969151c5.bindPopup(popup_cd8e300929dab6b8eb167418693bf4f1)
+        ;
+
+        
+    
+    
+            marker_2044cdc3e8fffd305408d81b969151c5.bindTooltip(
+                `<div>
+                     猿江材木蔵跡地...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+            var marker_49906791cafcd40a9775db0c22235597 = L.marker(
+                [35.70545, 139.72666],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_05ce27c9b183888ae1880f9deb72e7ec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_680ad624767c2f9838d50f22cb23d0e9 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_098aa90b6d55de927d4e058463d3ed30 = $(`<div id="html_098aa90b6d55de927d4e058463d3ed30" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>平和都市宣言</b><br>         <i>投稿者: ふじた</i><br>         タグ: 史跡B（上記以外）     </div>     </div>`)[0];
+                popup_680ad624767c2f9838d50f22cb23d0e9.setContent(html_098aa90b6d55de927d4e058463d3ed30);
+            
+        
+
+        marker_49906791cafcd40a9775db0c22235597.bindPopup(popup_680ad624767c2f9838d50f22cb23d0e9)
+        ;
+
+        
+    
+    
+            marker_49906791cafcd40a9775db0c22235597.bindTooltip(
+                `<div>
+                     平和都市宣言...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+            var marker_2bd535a722e4756b17af130940bb777f = L.marker(
+                [35.72177, 139.72578],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_db561c4ed69e3b9802a4a4c4992295f5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f5d25f7dcf19ed12205edebab7d1ded5 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_5642db4d0d5e4f98687b86a74e4fb7d1 = $(`<div id="html_5642db4d0d5e4f98687b86a74e4fb7d1" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>大隈重信、山縣有朋の墓</b><br>         <i>投稿者: ふじた</i><br>         タグ: 史跡A（観光名所級）     </div>     </div>`)[0];
+                popup_f5d25f7dcf19ed12205edebab7d1ded5.setContent(html_5642db4d0d5e4f98687b86a74e4fb7d1);
+            
+        
+
+        marker_2bd535a722e4756b17af130940bb777f.bindPopup(popup_f5d25f7dcf19ed12205edebab7d1ded5)
+        ;
+
+        
+    
+    
+            marker_2bd535a722e4756b17af130940bb777f.bindTooltip(
+                `<div>
+                     大隈重信、山縣有朋の墓...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+            var marker_f6d12e6b9e33cf4d4b85e41e8926c00f = L.marker(
+                [35.71381, 139.7312],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_3a16410fc6d7cc1b3f15090ba6eb06ae = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8668abb3ae1ef32c99ab0f996b981ae6 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_b19d91e2d61db6c7f4a5038680e9440c = $(`<div id="html_b19d91e2d61db6c7f4a5038680e9440c" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>鳩山一郎のお家</b><br>         <i>投稿者: かほ</i><br>         タグ: 史跡A（観光名所級）     </div>     </div>`)[0];
+                popup_8668abb3ae1ef32c99ab0f996b981ae6.setContent(html_b19d91e2d61db6c7f4a5038680e9440c);
+            
+        
+
+        marker_f6d12e6b9e33cf4d4b85e41e8926c00f.bindPopup(popup_8668abb3ae1ef32c99ab0f996b981ae6)
+        ;
+
+        
+    
+    
+            marker_f6d12e6b9e33cf4d4b85e41e8926c00f.bindTooltip(
+                `<div>
+                     鳩山一郎のお家...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+            var marker_86daed395cf29bed13a09ca0dade4685 = L.marker(
+                [35.16383753, 138.7099495],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_be6dbcc6e92308deb87d780550584414 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightred",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3db676d3eac006e49b721b312446d080 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_bd824f080e59a22f646ae3e95dbf0970 = $(`<div id="html_bd824f080e59a22f646ae3e95dbf0970" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>岳南鉄道工場夜景</b><br>         <i>投稿者: きくっちー</i><br>         タグ: 史跡B（小規模）     </div>     </div>`)[0];
+                popup_3db676d3eac006e49b721b312446d080.setContent(html_bd824f080e59a22f646ae3e95dbf0970);
+            
+        
+
+        marker_86daed395cf29bed13a09ca0dade4685.bindPopup(popup_3db676d3eac006e49b721b312446d080)
+        ;
+
+        
+    
+    
+            marker_86daed395cf29bed13a09ca0dade4685.bindTooltip(
+                `<div>
+                     岳南鉄道工場夜景...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+            var marker_6d28d808dc0d252c8463d46fe778ea2b = L.marker(
+                [35.70337057, 139.7606665],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_a0f6b3dadfab63cbb3135a7e84d22684 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "yellow",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_12e9abb12d6fe664485efb2f21453608 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_712c75e669fa76e1b46ee79f1b08ebc4 = $(`<div id="html_712c75e669fa76e1b46ee79f1b08ebc4" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>水道歴史館</b><br>         <i>投稿者: かほ</i><br>         タグ: 展示施設（博物館 等）,玉川・神田上水     </div>     </div>`)[0];
+                popup_12e9abb12d6fe664485efb2f21453608.setContent(html_712c75e669fa76e1b46ee79f1b08ebc4);
+            
+        
+
+        marker_6d28d808dc0d252c8463d46fe778ea2b.bindPopup(popup_12e9abb12d6fe664485efb2f21453608)
+        ;
+
+        
+    
+    
+            marker_6d28d808dc0d252c8463d46fe778ea2b.bindTooltip(
+                `<div>
+                     水道歴史館...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+            var marker_898ec88f1588ff4539e5d8dfdaa1745e = L.marker(
+                [35.70323553, 139.7602615],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_da1f78dcf801d75cc6ce51e3d7614260 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a6f97fe702d5bd7050c950575da02ff3 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_275c163aa9236065d8e137e1aa7bb3f5 = $(`<div id="html_275c163aa9236065d8e137e1aa7bb3f5" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>神田上水石樋：昭和62年発掘され、移設されたもの。400年以上前の石樋がそのままの姿を保っている。</b><br>         <i>投稿者: かほ</i><br>         タグ: 玉川・神田上水     </div>     </div>`)[0];
+                popup_a6f97fe702d5bd7050c950575da02ff3.setContent(html_275c163aa9236065d8e137e1aa7bb3f5);
+            
+        
+
+        marker_898ec88f1588ff4539e5d8dfdaa1745e.bindPopup(popup_a6f97fe702d5bd7050c950575da02ff3)
+        ;
+
+        
+    
+    
+            marker_898ec88f1588ff4539e5d8dfdaa1745e.bindTooltip(
+                `<div>
+                     神田上水石樋：昭和62年発掘さ...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+            var marker_2644e8065f8bead5f3aee28a6a50c8d5 = L.marker(
+                [35.70195179, 139.7565833],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_6dae426a3c10d9e98fac9a1ee6e654bf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_efb579f6ee6e0b4c256d8f97d5b2866b = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_293292cdb4e43ae269ef855638bec788 = $(`<div id="html_293292cdb4e43ae269ef855638bec788" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>お茶の水分水路：神田上水の分水路跡</b><br>         <i>投稿者: かほ</i><br>         タグ: 玉川・神田上水     </div>     </div>`)[0];
+                popup_efb579f6ee6e0b4c256d8f97d5b2866b.setContent(html_293292cdb4e43ae269ef855638bec788);
+            
+        
+
+        marker_2644e8065f8bead5f3aee28a6a50c8d5.bindPopup(popup_efb579f6ee6e0b4c256d8f97d5b2866b)
+        ;
+
+        
+    
+    
+            marker_2644e8065f8bead5f3aee28a6a50c8d5.bindTooltip(
+                `<div>
+                     お茶の水分水路：神田上水の分水...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+            var marker_e1b11419c5e1741cd6d13213fae5fa6d = L.marker(
+                [35.70191505, 139.7570678],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_a8b2039fe11df19e0cf8148c936d5093 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6401027fa45f6ebbd29354dd54d9e915 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_b587ae94831033d6e723b92630a19bc7 = $(`<div id="html_b587ae94831033d6e723b92630a19bc7" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>神田上水懸樋跡：昔、懸樋がかけられていた場所。神田川の流れは江戸の頃から変化していないため、古い写真と比較することもできる。</b><br>         <i>投稿者: かほ</i><br>         タグ: 玉川・神田上水     </div>     </div>`)[0];
+                popup_6401027fa45f6ebbd29354dd54d9e915.setContent(html_b587ae94831033d6e723b92630a19bc7);
+            
+        
+
+        marker_e1b11419c5e1741cd6d13213fae5fa6d.bindPopup(popup_6401027fa45f6ebbd29354dd54d9e915)
+        ;
+
+        
+    
+    
+            marker_e1b11419c5e1741cd6d13213fae5fa6d.bindTooltip(
+                `<div>
+                     神田上水懸樋跡：昔、懸樋がかけ...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+            var marker_4bfc2f9691867a5dfb55f206b0005097 = L.marker(
+                [35.68777307, 139.7161699],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_0b44b8b919938816605fd3b10c32ee57 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a20938d7635d29a3110e54a447714852 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_847dd55ca645e59b3a19ca2900533231 = $(`<div id="html_847dd55ca645e59b3a19ca2900533231" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>神田上水終点：神田上水の終着点。</b><br>         <i>投稿者: かほ</i><br>         タグ: 玉川・神田上水     </div>     </div>`)[0];
+                popup_a20938d7635d29a3110e54a447714852.setContent(html_847dd55ca645e59b3a19ca2900533231);
+            
+        
+
+        marker_4bfc2f9691867a5dfb55f206b0005097.bindPopup(popup_a20938d7635d29a3110e54a447714852)
+        ;
+
+        
+    
+    
+            marker_4bfc2f9691867a5dfb55f206b0005097.bindTooltip(
+                `<div>
+                     神田上水終点：神田上水の終着点...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+            var marker_9ef6eb04e573374e6f6595cc716ddf74 = L.marker(
+                [35.68755988, 139.7150342],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_9cdd2a6f05db570c08d9763e6e91e122 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6de8ae5eff0488c964034496995f9f67 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_9749e3cfc5f2ed14abdd40ab54954bb4 = $(`<div id="html_9749e3cfc5f2ed14abdd40ab54954bb4" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>玉川上水水番所跡：江戸時代、水門の管理を行う場所だった。今は四谷区民センターで、施設には東京都水道局の新宿営業所が入っている。</b><br>         <i>投稿者: かほ</i><br>         タグ: 玉川・神田上水     </div>     </div>`)[0];
+                popup_6de8ae5eff0488c964034496995f9f67.setContent(html_9749e3cfc5f2ed14abdd40ab54954bb4);
+            
+        
+
+        marker_9ef6eb04e573374e6f6595cc716ddf74.bindPopup(popup_6de8ae5eff0488c964034496995f9f67)
+        ;
+
+        
+    
+    
+            marker_9ef6eb04e573374e6f6595cc716ddf74.bindTooltip(
+                `<div>
+                     玉川上水水番所跡：江戸時代、水...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+            var marker_b01e0c8dea75ae41d231662b63053f8a = L.marker(
+                [35.86683821, 139.5542733],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_a4e106a71e06389cf6206fe6f648e007 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b2d514dc34f000e18bac21061c7adad2 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_e6c39d0297ed891e78d7871a00eac9fd = $(`<div id="html_e6c39d0297ed891e78d7871a00eac9fd" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>いろは樋：水道橋にある神田上水の懸樋と同じ仕組みの樋が走っていた。なお、現在は当時の水路模型が展示されている。 出典：志木町史</b><br>         <i>投稿者: ふじた</i><br>         タグ: 玉川・神田上水     </div>     </div>`)[0];
+                popup_b2d514dc34f000e18bac21061c7adad2.setContent(html_e6c39d0297ed891e78d7871a00eac9fd);
+            
+        
+
+        marker_b01e0c8dea75ae41d231662b63053f8a.bindPopup(popup_b2d514dc34f000e18bac21061c7adad2)
+        ;
+
+        
+    
+    
+            marker_b01e0c8dea75ae41d231662b63053f8a.bindTooltip(
+                `<div>
+                     いろは樋：水道橋にある神田上水...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+            var marker_5d467e86e5eb3a8486c442654f6a52a4 = L.marker(
+                [35.83496621, 139.5800302],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_eaab10d0af92b759ab0f2c9d8c470971 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_360e5b1622ffd1e2663003fc2812c03b = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_c47ea2c2975a0264af6951c2bdb2a6b2 = $(`<div id="html_c47ea2c2975a0264af6951c2bdb2a6b2" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>下の水車跡：玉川上水沿いに設置されていた標準的なサイズの水車が展示されている。</b><br>         <i>投稿者: ふじた</i><br>         タグ: 玉川・神田上水     </div>     </div>`)[0];
+                popup_360e5b1622ffd1e2663003fc2812c03b.setContent(html_c47ea2c2975a0264af6951c2bdb2a6b2);
+            
+        
+
+        marker_5d467e86e5eb3a8486c442654f6a52a4.bindPopup(popup_360e5b1622ffd1e2663003fc2812c03b)
+        ;
+
+        
+    
+    
+            marker_5d467e86e5eb3a8486c442654f6a52a4.bindTooltip(
+                `<div>
+                     下の水車跡：玉川上水沿いに設置...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+            var marker_8cf7dd5ce1f9e102f13795206347479b = L.marker(
+                [35.83509895, 139.5804272],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_6abbd76bab96e947c2e36aad79582704 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_caf16cef37bf73f7c359d4d3a9976814 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_fc9c69869b4762b57561e48d65033201 = $(`<div id="html_fc9c69869b4762b57561e48d65033201" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>いろは樋の大桝：志木、新河岸川流域で用いられていた「いろは樋」を構成する大桝の実物が設置されている。住宅の真ん前に設置されているのでなかなかシュールである。</b><br>         <i>投稿者: ふじた</i><br>         タグ: 玉川・神田上水     </div>     </div>`)[0];
+                popup_caf16cef37bf73f7c359d4d3a9976814.setContent(html_fc9c69869b4762b57561e48d65033201);
+            
+        
+
+        marker_8cf7dd5ce1f9e102f13795206347479b.bindPopup(popup_caf16cef37bf73f7c359d4d3a9976814)
+        ;
+
+        
+    
+    
+            marker_8cf7dd5ce1f9e102f13795206347479b.bindTooltip(
+                `<div>
+                     いろは樋の大桝：志木、新河岸川...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+            var marker_4424a31c731db957df43a8f8e420eaef = L.marker(
+                [35.82302511, 139.5749698],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_fa9b83f50b4f2119d103691dff453696 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightred",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d97264a25fb34939d7c5cea526139f2e = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_df9fc0eb1ebcecc9fa715bf78edc844a = $(`<div id="html_df9fc0eb1ebcecc9fa715bf78edc844a" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>交通庵東上翁井下田慶十郎碑：志木駅設置のために資金を支出、鉄道計画を推進した偉人の石碑。東武東上線が志木駅を経由して川越まで開通したのは井下田・西武（にしぶ）さんの愛称で知られる西川武十郎の尽力があったからである。</b><br>         <i>投稿者: ふじた</i><br>         タグ: 史跡B（小規模）     </div>     </div>`)[0];
+                popup_d97264a25fb34939d7c5cea526139f2e.setContent(html_df9fc0eb1ebcecc9fa715bf78edc844a);
+            
+        
+
+        marker_4424a31c731db957df43a8f8e420eaef.bindPopup(popup_d97264a25fb34939d7c5cea526139f2e)
+        ;
+
+        
+    
+    
+            marker_4424a31c731db957df43a8f8e420eaef.bindTooltip(
+                `<div>
+                     交通庵東上翁井下田慶十郎碑：志...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+            var marker_2369d18101e92cdf1c062eaff4344b89 = L.marker(
+                [35.82274148, 139.5753564],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_d1f442bc90435a94aab6d6ccde185d5a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_576ec12f3eca4ec4334d70df51fc6f8a = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_f417919ea7411f30702940805c8212c4 = $(`<div id="html_f417919ea7411f30702940805c8212c4" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>にしぶ駐輪場：にしぶ　の名前は「西武」＝西川武十郎（にしかわ　ぶじゅうろう）を指す。井下田とともに東武鉄道の誘致に尽力した偉人である。</b><br>         <i>投稿者: ふじた</i><br>         タグ: 噂     </div>     </div>`)[0];
+                popup_576ec12f3eca4ec4334d70df51fc6f8a.setContent(html_f417919ea7411f30702940805c8212c4);
+            
+        
+
+        marker_2369d18101e92cdf1c062eaff4344b89.bindPopup(popup_576ec12f3eca4ec4334d70df51fc6f8a)
+        ;
+
+        
+    
+    
+            marker_2369d18101e92cdf1c062eaff4344b89.bindTooltip(
+                `<div>
+                     にしぶ駐輪場：にしぶ　の名前は...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2369d18101e92cdf1c062eaff4344b89.setIcon(icon_d1f442bc90435a94aab6d6ccde185d5a);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+                marker_2369d18101e92cdf1c062eaff4344b89.setIcon(icon_d1f442bc90435a94aab6d6ccde185d5a);
+            
+    
+            var marker_772fa949a2e2e3634a2c0c2c7a25cce0 = L.marker(
+                [35.82914646, 139.5801698],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_e1372136caf1e87701cd5d8f536d5664 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightred",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fb47e035228b9f47b9dbcea85b5ce37d = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_5805f53d35306142b97dd1df68244fcc = $(`<div id="html_5805f53d35306142b97dd1df68244fcc" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>江戸通：その昔、島流になった罪人が志木を出るときに使った通路である</b><br>         <i>投稿者: ふじた</i><br>         タグ: 史跡B（小規模）     </div>     </div>`)[0];
+                popup_fb47e035228b9f47b9dbcea85b5ce37d.setContent(html_5805f53d35306142b97dd1df68244fcc);
+            
+        
+
+        marker_772fa949a2e2e3634a2c0c2c7a25cce0.bindPopup(popup_fb47e035228b9f47b9dbcea85b5ce37d)
+        ;
+
+        
+    
+    
+            marker_772fa949a2e2e3634a2c0c2c7a25cce0.bindTooltip(
+                `<div>
+                     江戸通：その昔、島流になった罪...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_772fa949a2e2e3634a2c0c2c7a25cce0.setIcon(icon_e1372136caf1e87701cd5d8f536d5664);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+                marker_2369d18101e92cdf1c062eaff4344b89.setIcon(icon_d1f442bc90435a94aab6d6ccde185d5a);
+            
+    
+                marker_772fa949a2e2e3634a2c0c2c7a25cce0.setIcon(icon_e1372136caf1e87701cd5d8f536d5664);
+            
+    
+            var marker_6d8d7095729d272fc07c9ac57c213a35 = L.marker(
+                [35.83069648, 139.5796518],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_0b027617ca5bbf63aad9e715dcc7483b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3a32c0d8d2f1bb85d0e1615f4bc0dbaa = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_c89508ccbe48689ac668532ce9d74c75 = $(`<div id="html_c89508ccbe48689ac668532ce9d74c75" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>三ツ子稲荷：迷い狐を助けた商人・長太郎。翌朝、狐は三匹の小狐を産んでいた。ところが、母狐は間もなく死に、三匹の小狐も次々に命を落としてしまう。心を痛めた長太郎が狐たちを弔うために建てたのがこの三ツ子稲荷で、長太郎の店は大きくなり、いつしか「角長」と呼ばれるようになった。なお、この「角長」もすぐ近くにある。現在も角長の方が三ツ子稲荷の管理をしているとのこと。</b><br>         <i>投稿者: ふじた</i><br>         タグ: 噂     </div>     </div>`)[0];
+                popup_3a32c0d8d2f1bb85d0e1615f4bc0dbaa.setContent(html_c89508ccbe48689ac668532ce9d74c75);
+            
+        
+
+        marker_6d8d7095729d272fc07c9ac57c213a35.bindPopup(popup_3a32c0d8d2f1bb85d0e1615f4bc0dbaa)
+        ;
+
+        
+    
+    
+            marker_6d8d7095729d272fc07c9ac57c213a35.bindTooltip(
+                `<div>
+                     三ツ子稲荷：迷い狐を助けた商人...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6d8d7095729d272fc07c9ac57c213a35.setIcon(icon_0b027617ca5bbf63aad9e715dcc7483b);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+                marker_2369d18101e92cdf1c062eaff4344b89.setIcon(icon_d1f442bc90435a94aab6d6ccde185d5a);
+            
+    
+                marker_772fa949a2e2e3634a2c0c2c7a25cce0.setIcon(icon_e1372136caf1e87701cd5d8f536d5664);
+            
+    
+                marker_6d8d7095729d272fc07c9ac57c213a35.setIcon(icon_0b027617ca5bbf63aad9e715dcc7483b);
+            
+    
+            var marker_6ec277b541b9c7c853900f385cf0daa8 = L.marker(
+                [35.8379519, 139.5828022],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_f36f445452ee97e928ec721cbfbd0a14 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_68c4a07f49bce31461b6ac34d89a3712 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_caf4cafe0239ae793770a52efed3d67c = $(`<div id="html_caf4cafe0239ae793770a52efed3d67c" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>中宗岡天神：志木ではカッパ伝説が有名であるが、「きゅうりを食べない」という家も多い。これは河童関連の伝説ではなく、この天神さんの社紋が丸に庄内かたばみ紋であることに由来する。丸に庄内かたばみ紋は、きゅうりの輪切りにそっくりの形である。このため、戦時中にやむを得ずきゅうりを食べるときも、輪切りにしないよう工夫したらしい。</b><br>         <i>投稿者: ふじた</i><br>         タグ: 噂     </div>     </div>`)[0];
+                popup_68c4a07f49bce31461b6ac34d89a3712.setContent(html_caf4cafe0239ae793770a52efed3d67c);
+            
+        
+
+        marker_6ec277b541b9c7c853900f385cf0daa8.bindPopup(popup_68c4a07f49bce31461b6ac34d89a3712)
+        ;
+
+        
+    
+    
+            marker_6ec277b541b9c7c853900f385cf0daa8.bindTooltip(
+                `<div>
+                     中宗岡天神：志木ではカッパ伝説...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6ec277b541b9c7c853900f385cf0daa8.setIcon(icon_f36f445452ee97e928ec721cbfbd0a14);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+                marker_2369d18101e92cdf1c062eaff4344b89.setIcon(icon_d1f442bc90435a94aab6d6ccde185d5a);
+            
+    
+                marker_772fa949a2e2e3634a2c0c2c7a25cce0.setIcon(icon_e1372136caf1e87701cd5d8f536d5664);
+            
+    
+                marker_6d8d7095729d272fc07c9ac57c213a35.setIcon(icon_0b027617ca5bbf63aad9e715dcc7483b);
+            
+    
+                marker_6ec277b541b9c7c853900f385cf0daa8.setIcon(icon_f36f445452ee97e928ec721cbfbd0a14);
+            
+    
+            var marker_a1adc7c920914188d6e83e638c3b3226 = L.marker(
+                [35.8349981, 139.5793311],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_88ad43c598a5a1097503d9ab63fe06c7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightred",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_691eb6adc6754ae92f022cca4cb3dabc = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_40b30050902ea0119cb6fe31b182cf4f = $(`<div id="html_40b30050902ea0119cb6fe31b182cf4f" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>西川家潜り門：江戸末期の1866年頃のもの。柱や門には武州一揆の刀傷がある。この辺りの組頭を務めた名家で、通りに並ぶ店や家の表札をよく見ると「西川」の名前が多いことに気づく。なお、現在は医者が多い模様。</b><br>         <i>投稿者: ふじた</i><br>         タグ: 史跡B（小規模）     </div>     </div>`)[0];
+                popup_691eb6adc6754ae92f022cca4cb3dabc.setContent(html_40b30050902ea0119cb6fe31b182cf4f);
+            
+        
+
+        marker_a1adc7c920914188d6e83e638c3b3226.bindPopup(popup_691eb6adc6754ae92f022cca4cb3dabc)
+        ;
+
+        
+    
+    
+            marker_a1adc7c920914188d6e83e638c3b3226.bindTooltip(
+                `<div>
+                     西川家潜り門：江戸末期の186...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a1adc7c920914188d6e83e638c3b3226.setIcon(icon_88ad43c598a5a1097503d9ab63fe06c7);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+                marker_2369d18101e92cdf1c062eaff4344b89.setIcon(icon_d1f442bc90435a94aab6d6ccde185d5a);
+            
+    
+                marker_772fa949a2e2e3634a2c0c2c7a25cce0.setIcon(icon_e1372136caf1e87701cd5d8f536d5664);
+            
+    
+                marker_6d8d7095729d272fc07c9ac57c213a35.setIcon(icon_0b027617ca5bbf63aad9e715dcc7483b);
+            
+    
+                marker_6ec277b541b9c7c853900f385cf0daa8.setIcon(icon_f36f445452ee97e928ec721cbfbd0a14);
+            
+    
+                marker_a1adc7c920914188d6e83e638c3b3226.setIcon(icon_88ad43c598a5a1097503d9ab63fe06c7);
+            
+    
+            var marker_74b4d1419bc85b1f79123c25591f7cf3 = L.marker(
+                [35.0951, 138.4447],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_868907fb98e8429de239653e8a716e60 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a381ec9e57ca27db00364a3df3239aa5 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_903fbc3e68dde4e88fdb580e5e3e7280 = $(`<div id="html_903fbc3e68dde4e88fdb580e5e3e7280" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>静岡県内最大級の前方後方墳。未発掘なので詳細は明らかではありませんが4世紀半ばから後半に作られたものだと考えられている。墳丘全面に葺石が施されている。</b><br>         <i>投稿者: きくっちー</i><br>         タグ: 史跡A（観光名所級）     </div>     </div>`)[0];
+                popup_a381ec9e57ca27db00364a3df3239aa5.setContent(html_903fbc3e68dde4e88fdb580e5e3e7280);
+            
+        
+
+        marker_74b4d1419bc85b1f79123c25591f7cf3.bindPopup(popup_a381ec9e57ca27db00364a3df3239aa5)
+        ;
+
+        
+    
+    
+            marker_74b4d1419bc85b1f79123c25591f7cf3.bindTooltip(
+                `<div>
+                     静岡県内最大級の前方後方墳。未...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_74b4d1419bc85b1f79123c25591f7cf3.setIcon(icon_868907fb98e8429de239653e8a716e60);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+                marker_2369d18101e92cdf1c062eaff4344b89.setIcon(icon_d1f442bc90435a94aab6d6ccde185d5a);
+            
+    
+                marker_772fa949a2e2e3634a2c0c2c7a25cce0.setIcon(icon_e1372136caf1e87701cd5d8f536d5664);
+            
+    
+                marker_6d8d7095729d272fc07c9ac57c213a35.setIcon(icon_0b027617ca5bbf63aad9e715dcc7483b);
+            
+    
+                marker_6ec277b541b9c7c853900f385cf0daa8.setIcon(icon_f36f445452ee97e928ec721cbfbd0a14);
+            
+    
+                marker_a1adc7c920914188d6e83e638c3b3226.setIcon(icon_88ad43c598a5a1097503d9ab63fe06c7);
+            
+    
+                marker_74b4d1419bc85b1f79123c25591f7cf3.setIcon(icon_868907fb98e8429de239653e8a716e60);
+            
+    
+            var marker_5df8287d60a9fc9f7f7b5b0e3f30842b = L.marker(
+                [37.0257489, 137.8705922],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_3c18be90c232ee275bfe3a3297eb04df = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "yellow",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_71ea8a30c181c11843eec836c58cd621 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_2a7b8603004e85f639a6956e4ee954e2 = $(`<div id="html_2a7b8603004e85f639a6956e4ee954e2" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>フォッサマグナミュージアム 糸魚川を代表する翡翠や大地の裂け目であるフォッサマグナについてなどを学べる博物館</b><br>         <i>投稿者: </i><br>         タグ: 展示施設（博物館 等）     </div>     </div>`)[0];
+                popup_71ea8a30c181c11843eec836c58cd621.setContent(html_2a7b8603004e85f639a6956e4ee954e2);
+            
+        
+
+        marker_5df8287d60a9fc9f7f7b5b0e3f30842b.bindPopup(popup_71ea8a30c181c11843eec836c58cd621)
+        ;
+
+        
+    
+    
+            marker_5df8287d60a9fc9f7f7b5b0e3f30842b.bindTooltip(
+                `<div>
+                     フォッサマグナミュージアム
+糸...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5df8287d60a9fc9f7f7b5b0e3f30842b.setIcon(icon_3c18be90c232ee275bfe3a3297eb04df);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+                marker_2369d18101e92cdf1c062eaff4344b89.setIcon(icon_d1f442bc90435a94aab6d6ccde185d5a);
+            
+    
+                marker_772fa949a2e2e3634a2c0c2c7a25cce0.setIcon(icon_e1372136caf1e87701cd5d8f536d5664);
+            
+    
+                marker_6d8d7095729d272fc07c9ac57c213a35.setIcon(icon_0b027617ca5bbf63aad9e715dcc7483b);
+            
+    
+                marker_6ec277b541b9c7c853900f385cf0daa8.setIcon(icon_f36f445452ee97e928ec721cbfbd0a14);
+            
+    
+                marker_a1adc7c920914188d6e83e638c3b3226.setIcon(icon_88ad43c598a5a1097503d9ab63fe06c7);
+            
+    
+                marker_74b4d1419bc85b1f79123c25591f7cf3.setIcon(icon_868907fb98e8429de239653e8a716e60);
+            
+    
+                marker_5df8287d60a9fc9f7f7b5b0e3f30842b.setIcon(icon_3c18be90c232ee275bfe3a3297eb04df);
+            
+    
+            var marker_0d544bbbc07f98af6b2adab5ccb31441 = L.marker(
+                [36.5937, 137.4144],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_adead2798c42986026c55a150c473904 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightred",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7035ff75bac905607a7d0c1dd9de4122 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_c79232a685f429453732c1a7ff50383d = $(`<div id="html_c79232a685f429453732c1a7ff50383d" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>親不知の由来：親は子を、子は親を省みることができない程に険しい道であることから、この名が付いたとされている。 海岸沿いは急な斜面になっている</b><br>         <i>投稿者: </i><br>         タグ: 史跡B（小規模）     </div>     </div>`)[0];
+                popup_7035ff75bac905607a7d0c1dd9de4122.setContent(html_c79232a685f429453732c1a7ff50383d);
+            
+        
+
+        marker_0d544bbbc07f98af6b2adab5ccb31441.bindPopup(popup_7035ff75bac905607a7d0c1dd9de4122)
+        ;
+
+        
+    
+    
+            marker_0d544bbbc07f98af6b2adab5ccb31441.bindTooltip(
+                `<div>
+                     親不知の由来：親は子を、子は親...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0d544bbbc07f98af6b2adab5ccb31441.setIcon(icon_adead2798c42986026c55a150c473904);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+                marker_2369d18101e92cdf1c062eaff4344b89.setIcon(icon_d1f442bc90435a94aab6d6ccde185d5a);
+            
+    
+                marker_772fa949a2e2e3634a2c0c2c7a25cce0.setIcon(icon_e1372136caf1e87701cd5d8f536d5664);
+            
+    
+                marker_6d8d7095729d272fc07c9ac57c213a35.setIcon(icon_0b027617ca5bbf63aad9e715dcc7483b);
+            
+    
+                marker_6ec277b541b9c7c853900f385cf0daa8.setIcon(icon_f36f445452ee97e928ec721cbfbd0a14);
+            
+    
+                marker_a1adc7c920914188d6e83e638c3b3226.setIcon(icon_88ad43c598a5a1097503d9ab63fe06c7);
+            
+    
+                marker_74b4d1419bc85b1f79123c25591f7cf3.setIcon(icon_868907fb98e8429de239653e8a716e60);
+            
+    
+                marker_5df8287d60a9fc9f7f7b5b0e3f30842b.setIcon(icon_3c18be90c232ee275bfe3a3297eb04df);
+            
+    
+                marker_0d544bbbc07f98af6b2adab5ccb31441.setIcon(icon_adead2798c42986026c55a150c473904);
+            
+    
+            var marker_1f3d8ff25066f64ed820ab3da030850b = L.marker(
+                [37.0249, 137.5134],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_7358de639bf2472612c65ffb9d472eb6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "yellow",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b9639e7046cf2bcfb6412fe00ffb3470 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_db762205cd1d2593aaa419970d196795 = $(`<div id="html_db762205cd1d2593aaa419970d196795" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>日本海を眺めることができる またジオパークの解説の看板がある</b><br>         <i>投稿者: 日本海展望台</i><br>         タグ: 展示施設（博物館 等）, 史跡B（小規模）     </div>     </div>`)[0];
+                popup_b9639e7046cf2bcfb6412fe00ffb3470.setContent(html_db762205cd1d2593aaa419970d196795);
+            
+        
+
+        marker_1f3d8ff25066f64ed820ab3da030850b.bindPopup(popup_b9639e7046cf2bcfb6412fe00ffb3470)
+        ;
+
+        
+    
+    
+            marker_1f3d8ff25066f64ed820ab3da030850b.bindTooltip(
+                `<div>
+                     日本海を眺めることができる
+ま...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1f3d8ff25066f64ed820ab3da030850b.setIcon(icon_7358de639bf2472612c65ffb9d472eb6);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+                marker_2369d18101e92cdf1c062eaff4344b89.setIcon(icon_d1f442bc90435a94aab6d6ccde185d5a);
+            
+    
+                marker_772fa949a2e2e3634a2c0c2c7a25cce0.setIcon(icon_e1372136caf1e87701cd5d8f536d5664);
+            
+    
+                marker_6d8d7095729d272fc07c9ac57c213a35.setIcon(icon_0b027617ca5bbf63aad9e715dcc7483b);
+            
+    
+                marker_6ec277b541b9c7c853900f385cf0daa8.setIcon(icon_f36f445452ee97e928ec721cbfbd0a14);
+            
+    
+                marker_a1adc7c920914188d6e83e638c3b3226.setIcon(icon_88ad43c598a5a1097503d9ab63fe06c7);
+            
+    
+                marker_74b4d1419bc85b1f79123c25591f7cf3.setIcon(icon_868907fb98e8429de239653e8a716e60);
+            
+    
+                marker_5df8287d60a9fc9f7f7b5b0e3f30842b.setIcon(icon_3c18be90c232ee275bfe3a3297eb04df);
+            
+    
+                marker_0d544bbbc07f98af6b2adab5ccb31441.setIcon(icon_adead2798c42986026c55a150c473904);
+            
+    
+                marker_1f3d8ff25066f64ed820ab3da030850b.setIcon(icon_7358de639bf2472612c65ffb9d472eb6);
+            
+    
+            var marker_4214f26c89703b0aa2eea5da1c2c8d62 = L.marker(
+                [37.0011, 137.4347],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_97b19a6a46eb351b8e556e3f1c49e233 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "yellow",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_790613a92a7d1cfac9d66594ad7a3c4b = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_0db18f0b8c8f0e4fb6d8872ebe7f402b = $(`<div id="html_0db18f0b8c8f0e4fb6d8872ebe7f402b" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>翡翠ふるさとの館が併設されており世界最大級のヒスイ原石が設置してある。 また鮮魚店が併設されており日本海の新鮮な魚介を楽しむことができる。</b><br>         <i>投稿者: 親不知ピアパーク</i><br>         タグ: 展示施設（博物館 等）     </div>     </div>`)[0];
+                popup_790613a92a7d1cfac9d66594ad7a3c4b.setContent(html_0db18f0b8c8f0e4fb6d8872ebe7f402b);
+            
+        
+
+        marker_4214f26c89703b0aa2eea5da1c2c8d62.bindPopup(popup_790613a92a7d1cfac9d66594ad7a3c4b)
+        ;
+
+        
+    
+    
+            marker_4214f26c89703b0aa2eea5da1c2c8d62.bindTooltip(
+                `<div>
+                     翡翠ふるさとの館が併設されてお...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4214f26c89703b0aa2eea5da1c2c8d62.setIcon(icon_97b19a6a46eb351b8e556e3f1c49e233);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+                marker_2369d18101e92cdf1c062eaff4344b89.setIcon(icon_d1f442bc90435a94aab6d6ccde185d5a);
+            
+    
+                marker_772fa949a2e2e3634a2c0c2c7a25cce0.setIcon(icon_e1372136caf1e87701cd5d8f536d5664);
+            
+    
+                marker_6d8d7095729d272fc07c9ac57c213a35.setIcon(icon_0b027617ca5bbf63aad9e715dcc7483b);
+            
+    
+                marker_6ec277b541b9c7c853900f385cf0daa8.setIcon(icon_f36f445452ee97e928ec721cbfbd0a14);
+            
+    
+                marker_a1adc7c920914188d6e83e638c3b3226.setIcon(icon_88ad43c598a5a1097503d9ab63fe06c7);
+            
+    
+                marker_74b4d1419bc85b1f79123c25591f7cf3.setIcon(icon_868907fb98e8429de239653e8a716e60);
+            
+    
+                marker_5df8287d60a9fc9f7f7b5b0e3f30842b.setIcon(icon_3c18be90c232ee275bfe3a3297eb04df);
+            
+    
+                marker_0d544bbbc07f98af6b2adab5ccb31441.setIcon(icon_adead2798c42986026c55a150c473904);
+            
+    
+                marker_1f3d8ff25066f64ed820ab3da030850b.setIcon(icon_7358de639bf2472612c65ffb9d472eb6);
+            
+    
+                marker_4214f26c89703b0aa2eea5da1c2c8d62.setIcon(icon_97b19a6a46eb351b8e556e3f1c49e233);
+            
+    
+            var marker_43e1bae9b082810b5a322a3c4b6d44be = L.marker(
+                [37.0237, 137.5141],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_eaa8da49e862ac92d8d50f08b56ee812 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "yellow",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f89de4b2a1849173f0c9a1440f9b0d2c = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_c800d6b1c175cf801465333bf124900e = $(`<div id="html_c800d6b1c175cf801465333bf124900e" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>糸魚川駅にはジオパルという糸魚川ジオパークの情報を入手することができます。 また糸魚川駅に接続する大糸線で実際に使われていたキハ52を再利用した待合室や、トワイライトエクスプレスのモックアップ、ミニSLのくろひめ号などが公開されています。</b><br>         <i>投稿者: </i><br>         タグ: 展示施設（博物館 等）, 史跡B（小規模）     </div>     </div>`)[0];
+                popup_f89de4b2a1849173f0c9a1440f9b0d2c.setContent(html_c800d6b1c175cf801465333bf124900e);
+            
+        
+
+        marker_43e1bae9b082810b5a322a3c4b6d44be.bindPopup(popup_f89de4b2a1849173f0c9a1440f9b0d2c)
+        ;
+
+        
+    
+    
+            marker_43e1bae9b082810b5a322a3c4b6d44be.bindTooltip(
+                `<div>
+                     糸魚川駅にはジオパルという糸魚...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_43e1bae9b082810b5a322a3c4b6d44be.setIcon(icon_eaa8da49e862ac92d8d50f08b56ee812);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+                marker_2369d18101e92cdf1c062eaff4344b89.setIcon(icon_d1f442bc90435a94aab6d6ccde185d5a);
+            
+    
+                marker_772fa949a2e2e3634a2c0c2c7a25cce0.setIcon(icon_e1372136caf1e87701cd5d8f536d5664);
+            
+    
+                marker_6d8d7095729d272fc07c9ac57c213a35.setIcon(icon_0b027617ca5bbf63aad9e715dcc7483b);
+            
+    
+                marker_6ec277b541b9c7c853900f385cf0daa8.setIcon(icon_f36f445452ee97e928ec721cbfbd0a14);
+            
+    
+                marker_a1adc7c920914188d6e83e638c3b3226.setIcon(icon_88ad43c598a5a1097503d9ab63fe06c7);
+            
+    
+                marker_74b4d1419bc85b1f79123c25591f7cf3.setIcon(icon_868907fb98e8429de239653e8a716e60);
+            
+    
+                marker_5df8287d60a9fc9f7f7b5b0e3f30842b.setIcon(icon_3c18be90c232ee275bfe3a3297eb04df);
+            
+    
+                marker_0d544bbbc07f98af6b2adab5ccb31441.setIcon(icon_adead2798c42986026c55a150c473904);
+            
+    
+                marker_1f3d8ff25066f64ed820ab3da030850b.setIcon(icon_7358de639bf2472612c65ffb9d472eb6);
+            
+    
+                marker_4214f26c89703b0aa2eea5da1c2c8d62.setIcon(icon_97b19a6a46eb351b8e556e3f1c49e233);
+            
+    
+                marker_43e1bae9b082810b5a322a3c4b6d44be.setIcon(icon_eaa8da49e862ac92d8d50f08b56ee812);
+            
+    
+            var marker_f5c3642e61f2c12d734568f2ae96659a = L.marker(
+                [37.0744, 138.0336],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_871db045cbc5d97b4d027ef508be0da4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightred",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3d60c8c9e6eea541568f4e5129e7cda0 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_ac48208b5318059f14824c26fb8ce5c1 = $(`<div id="html_ac48208b5318059f14824c26fb8ce5c1" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>日本有数の山岳トンネル駅です。 290段の階段を超えるとホームにたどり着けます。</b><br>         <i>投稿者: </i><br>         タグ: 史跡B（小規模）     </div>     </div>`)[0];
+                popup_3d60c8c9e6eea541568f4e5129e7cda0.setContent(html_ac48208b5318059f14824c26fb8ce5c1);
+            
+        
+
+        marker_f5c3642e61f2c12d734568f2ae96659a.bindPopup(popup_3d60c8c9e6eea541568f4e5129e7cda0)
+        ;
+
+        
+    
+    
+            marker_f5c3642e61f2c12d734568f2ae96659a.bindTooltip(
+                `<div>
+                     日本有数の山岳トンネル駅です。...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f5c3642e61f2c12d734568f2ae96659a.setIcon(icon_871db045cbc5d97b4d027ef508be0da4);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+                marker_2369d18101e92cdf1c062eaff4344b89.setIcon(icon_d1f442bc90435a94aab6d6ccde185d5a);
+            
+    
+                marker_772fa949a2e2e3634a2c0c2c7a25cce0.setIcon(icon_e1372136caf1e87701cd5d8f536d5664);
+            
+    
+                marker_6d8d7095729d272fc07c9ac57c213a35.setIcon(icon_0b027617ca5bbf63aad9e715dcc7483b);
+            
+    
+                marker_6ec277b541b9c7c853900f385cf0daa8.setIcon(icon_f36f445452ee97e928ec721cbfbd0a14);
+            
+    
+                marker_a1adc7c920914188d6e83e638c3b3226.setIcon(icon_88ad43c598a5a1097503d9ab63fe06c7);
+            
+    
+                marker_74b4d1419bc85b1f79123c25591f7cf3.setIcon(icon_868907fb98e8429de239653e8a716e60);
+            
+    
+                marker_5df8287d60a9fc9f7f7b5b0e3f30842b.setIcon(icon_3c18be90c232ee275bfe3a3297eb04df);
+            
+    
+                marker_0d544bbbc07f98af6b2adab5ccb31441.setIcon(icon_adead2798c42986026c55a150c473904);
+            
+    
+                marker_1f3d8ff25066f64ed820ab3da030850b.setIcon(icon_7358de639bf2472612c65ffb9d472eb6);
+            
+    
+                marker_4214f26c89703b0aa2eea5da1c2c8d62.setIcon(icon_97b19a6a46eb351b8e556e3f1c49e233);
+            
+    
+                marker_43e1bae9b082810b5a322a3c4b6d44be.setIcon(icon_eaa8da49e862ac92d8d50f08b56ee812);
+            
+    
+                marker_f5c3642e61f2c12d734568f2ae96659a.setIcon(icon_871db045cbc5d97b4d027ef508be0da4);
+            
+    
+            var marker_04c0532c963c9f7b42d7157e368ef17e = L.marker(
+                [35.8013862, 139.0515788],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_d9a5f61ea30f097a6cec971695712dfb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0a7cd22394525c1eb58c3c43590908bd = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_c9a160f547bbebf34192782873050f55 = $(`<div id="html_c9a160f547bbebf34192782873050f55" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>奥多摩湖。玉川上水の取水地</b><br>         <i>投稿者: かほ</i><br>         タグ: 玉川・神田上水     </div>     </div>`)[0];
+                popup_0a7cd22394525c1eb58c3c43590908bd.setContent(html_c9a160f547bbebf34192782873050f55);
+            
+        
+
+        marker_04c0532c963c9f7b42d7157e368ef17e.bindPopup(popup_0a7cd22394525c1eb58c3c43590908bd)
+        ;
+
+        
+    
+    
+            marker_04c0532c963c9f7b42d7157e368ef17e.bindTooltip(
+                `<div>
+                     奥多摩湖。玉川上水の取水地...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_04c0532c963c9f7b42d7157e368ef17e.setIcon(icon_d9a5f61ea30f097a6cec971695712dfb);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+                marker_2369d18101e92cdf1c062eaff4344b89.setIcon(icon_d1f442bc90435a94aab6d6ccde185d5a);
+            
+    
+                marker_772fa949a2e2e3634a2c0c2c7a25cce0.setIcon(icon_e1372136caf1e87701cd5d8f536d5664);
+            
+    
+                marker_6d8d7095729d272fc07c9ac57c213a35.setIcon(icon_0b027617ca5bbf63aad9e715dcc7483b);
+            
+    
+                marker_6ec277b541b9c7c853900f385cf0daa8.setIcon(icon_f36f445452ee97e928ec721cbfbd0a14);
+            
+    
+                marker_a1adc7c920914188d6e83e638c3b3226.setIcon(icon_88ad43c598a5a1097503d9ab63fe06c7);
+            
+    
+                marker_74b4d1419bc85b1f79123c25591f7cf3.setIcon(icon_868907fb98e8429de239653e8a716e60);
+            
+    
+                marker_5df8287d60a9fc9f7f7b5b0e3f30842b.setIcon(icon_3c18be90c232ee275bfe3a3297eb04df);
+            
+    
+                marker_0d544bbbc07f98af6b2adab5ccb31441.setIcon(icon_adead2798c42986026c55a150c473904);
+            
+    
+                marker_1f3d8ff25066f64ed820ab3da030850b.setIcon(icon_7358de639bf2472612c65ffb9d472eb6);
+            
+    
+                marker_4214f26c89703b0aa2eea5da1c2c8d62.setIcon(icon_97b19a6a46eb351b8e556e3f1c49e233);
+            
+    
+                marker_43e1bae9b082810b5a322a3c4b6d44be.setIcon(icon_eaa8da49e862ac92d8d50f08b56ee812);
+            
+    
+                marker_f5c3642e61f2c12d734568f2ae96659a.setIcon(icon_871db045cbc5d97b4d027ef508be0da4);
+            
+    
+                marker_04c0532c963c9f7b42d7157e368ef17e.setIcon(icon_d9a5f61ea30f097a6cec971695712dfb);
+            
+    
+            var marker_2e14cb9610e907034c08af18cb2b6ad8 = L.marker(
+                [35.75641696, 139.3083943],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_c7849ac51cbbd14398a043dbc4d42ac6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1f189b6f6c4965bac0fd1525bd7c4e34 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_91aa061b4244e31f264f9bcde94805c3 = $(`<div id="html_91aa061b4244e31f264f9bcde94805c3" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>水番屋跡。ここが取水堰に最も近い番屋。</b><br>         <i>投稿者: かほ</i><br>         タグ: 玉川・神田上水     </div>     </div>`)[0];
+                popup_1f189b6f6c4965bac0fd1525bd7c4e34.setContent(html_91aa061b4244e31f264f9bcde94805c3);
+            
+        
+
+        marker_2e14cb9610e907034c08af18cb2b6ad8.bindPopup(popup_1f189b6f6c4965bac0fd1525bd7c4e34)
+        ;
+
+        
+    
+    
+            marker_2e14cb9610e907034c08af18cb2b6ad8.bindTooltip(
+                `<div>
+                     水番屋跡。ここが取水堰に最も近...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2e14cb9610e907034c08af18cb2b6ad8.setIcon(icon_c7849ac51cbbd14398a043dbc4d42ac6);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+                marker_2369d18101e92cdf1c062eaff4344b89.setIcon(icon_d1f442bc90435a94aab6d6ccde185d5a);
+            
+    
+                marker_772fa949a2e2e3634a2c0c2c7a25cce0.setIcon(icon_e1372136caf1e87701cd5d8f536d5664);
+            
+    
+                marker_6d8d7095729d272fc07c9ac57c213a35.setIcon(icon_0b027617ca5bbf63aad9e715dcc7483b);
+            
+    
+                marker_6ec277b541b9c7c853900f385cf0daa8.setIcon(icon_f36f445452ee97e928ec721cbfbd0a14);
+            
+    
+                marker_a1adc7c920914188d6e83e638c3b3226.setIcon(icon_88ad43c598a5a1097503d9ab63fe06c7);
+            
+    
+                marker_74b4d1419bc85b1f79123c25591f7cf3.setIcon(icon_868907fb98e8429de239653e8a716e60);
+            
+    
+                marker_5df8287d60a9fc9f7f7b5b0e3f30842b.setIcon(icon_3c18be90c232ee275bfe3a3297eb04df);
+            
+    
+                marker_0d544bbbc07f98af6b2adab5ccb31441.setIcon(icon_adead2798c42986026c55a150c473904);
+            
+    
+                marker_1f3d8ff25066f64ed820ab3da030850b.setIcon(icon_7358de639bf2472612c65ffb9d472eb6);
+            
+    
+                marker_4214f26c89703b0aa2eea5da1c2c8d62.setIcon(icon_97b19a6a46eb351b8e556e3f1c49e233);
+            
+    
+                marker_43e1bae9b082810b5a322a3c4b6d44be.setIcon(icon_eaa8da49e862ac92d8d50f08b56ee812);
+            
+    
+                marker_f5c3642e61f2c12d734568f2ae96659a.setIcon(icon_871db045cbc5d97b4d027ef508be0da4);
+            
+    
+                marker_04c0532c963c9f7b42d7157e368ef17e.setIcon(icon_d9a5f61ea30f097a6cec971695712dfb);
+            
+    
+                marker_2e14cb9610e907034c08af18cb2b6ad8.setIcon(icon_c7849ac51cbbd14398a043dbc4d42ac6);
+            
+    
+            var marker_8998edd401334d5ead12a61d0a4e8ae4 = L.marker(
+                [35.75586242, 139.31032],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_0e404a6f7e81cdb13d19cec74b5d484a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dd636af9e94e82c4ee88bd17ab5dd8ea = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_f84afdc7de2cfd924a36b4209ffa1ed9 = $(`<div id="html_f84afdc7de2cfd924a36b4209ffa1ed9" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>羽村取水堰。ここから玉川上水がスタートする。近くには牛（当時、水の流れをコントロールするために用いられた建造物）の実物大模型がある。</b><br>         <i>投稿者: かほ</i><br>         タグ: 玉川・神田上水     </div>     </div>`)[0];
+                popup_dd636af9e94e82c4ee88bd17ab5dd8ea.setContent(html_f84afdc7de2cfd924a36b4209ffa1ed9);
+            
+        
+
+        marker_8998edd401334d5ead12a61d0a4e8ae4.bindPopup(popup_dd636af9e94e82c4ee88bd17ab5dd8ea)
+        ;
+
+        
+    
+    
+            marker_8998edd401334d5ead12a61d0a4e8ae4.bindTooltip(
+                `<div>
+                     羽村取水堰。ここから玉川上水が...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8998edd401334d5ead12a61d0a4e8ae4.setIcon(icon_0e404a6f7e81cdb13d19cec74b5d484a);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+                marker_2369d18101e92cdf1c062eaff4344b89.setIcon(icon_d1f442bc90435a94aab6d6ccde185d5a);
+            
+    
+                marker_772fa949a2e2e3634a2c0c2c7a25cce0.setIcon(icon_e1372136caf1e87701cd5d8f536d5664);
+            
+    
+                marker_6d8d7095729d272fc07c9ac57c213a35.setIcon(icon_0b027617ca5bbf63aad9e715dcc7483b);
+            
+    
+                marker_6ec277b541b9c7c853900f385cf0daa8.setIcon(icon_f36f445452ee97e928ec721cbfbd0a14);
+            
+    
+                marker_a1adc7c920914188d6e83e638c3b3226.setIcon(icon_88ad43c598a5a1097503d9ab63fe06c7);
+            
+    
+                marker_74b4d1419bc85b1f79123c25591f7cf3.setIcon(icon_868907fb98e8429de239653e8a716e60);
+            
+    
+                marker_5df8287d60a9fc9f7f7b5b0e3f30842b.setIcon(icon_3c18be90c232ee275bfe3a3297eb04df);
+            
+    
+                marker_0d544bbbc07f98af6b2adab5ccb31441.setIcon(icon_adead2798c42986026c55a150c473904);
+            
+    
+                marker_1f3d8ff25066f64ed820ab3da030850b.setIcon(icon_7358de639bf2472612c65ffb9d472eb6);
+            
+    
+                marker_4214f26c89703b0aa2eea5da1c2c8d62.setIcon(icon_97b19a6a46eb351b8e556e3f1c49e233);
+            
+    
+                marker_43e1bae9b082810b5a322a3c4b6d44be.setIcon(icon_eaa8da49e862ac92d8d50f08b56ee812);
+            
+    
+                marker_f5c3642e61f2c12d734568f2ae96659a.setIcon(icon_871db045cbc5d97b4d027ef508be0da4);
+            
+    
+                marker_04c0532c963c9f7b42d7157e368ef17e.setIcon(icon_d9a5f61ea30f097a6cec971695712dfb);
+            
+    
+                marker_2e14cb9610e907034c08af18cb2b6ad8.setIcon(icon_c7849ac51cbbd14398a043dbc4d42ac6);
+            
+    
+                marker_8998edd401334d5ead12a61d0a4e8ae4.setIcon(icon_0e404a6f7e81cdb13d19cec74b5d484a);
+            
+    
+            var marker_316cdb7f0151616010d0b109c849a93e = L.marker(
+                [35.75515665, 139.3100405],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_1c62078bb795dd6a8c7efdb08de4650f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5b96d81ec785f87303ebca1f9505ab68 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_f6672363877d018149c3e2c2bead1d18 = $(`<div id="html_f6672363877d018149c3e2c2bead1d18" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>玉川兄弟の像。水道歴史館の像と比べると、ちょっと老けている。</b><br>         <i>投稿者: かほ</i><br>         タグ: 玉川・神田上水     </div>     </div>`)[0];
+                popup_5b96d81ec785f87303ebca1f9505ab68.setContent(html_f6672363877d018149c3e2c2bead1d18);
+            
+        
+
+        marker_316cdb7f0151616010d0b109c849a93e.bindPopup(popup_5b96d81ec785f87303ebca1f9505ab68)
+        ;
+
+        
+    
+    
+            marker_316cdb7f0151616010d0b109c849a93e.bindTooltip(
+                `<div>
+                     玉川兄弟の像。水道歴史館の像と...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_316cdb7f0151616010d0b109c849a93e.setIcon(icon_1c62078bb795dd6a8c7efdb08de4650f);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+                marker_2369d18101e92cdf1c062eaff4344b89.setIcon(icon_d1f442bc90435a94aab6d6ccde185d5a);
+            
+    
+                marker_772fa949a2e2e3634a2c0c2c7a25cce0.setIcon(icon_e1372136caf1e87701cd5d8f536d5664);
+            
+    
+                marker_6d8d7095729d272fc07c9ac57c213a35.setIcon(icon_0b027617ca5bbf63aad9e715dcc7483b);
+            
+    
+                marker_6ec277b541b9c7c853900f385cf0daa8.setIcon(icon_f36f445452ee97e928ec721cbfbd0a14);
+            
+    
+                marker_a1adc7c920914188d6e83e638c3b3226.setIcon(icon_88ad43c598a5a1097503d9ab63fe06c7);
+            
+    
+                marker_74b4d1419bc85b1f79123c25591f7cf3.setIcon(icon_868907fb98e8429de239653e8a716e60);
+            
+    
+                marker_5df8287d60a9fc9f7f7b5b0e3f30842b.setIcon(icon_3c18be90c232ee275bfe3a3297eb04df);
+            
+    
+                marker_0d544bbbc07f98af6b2adab5ccb31441.setIcon(icon_adead2798c42986026c55a150c473904);
+            
+    
+                marker_1f3d8ff25066f64ed820ab3da030850b.setIcon(icon_7358de639bf2472612c65ffb9d472eb6);
+            
+    
+                marker_4214f26c89703b0aa2eea5da1c2c8d62.setIcon(icon_97b19a6a46eb351b8e556e3f1c49e233);
+            
+    
+                marker_43e1bae9b082810b5a322a3c4b6d44be.setIcon(icon_eaa8da49e862ac92d8d50f08b56ee812);
+            
+    
+                marker_f5c3642e61f2c12d734568f2ae96659a.setIcon(icon_871db045cbc5d97b4d027ef508be0da4);
+            
+    
+                marker_04c0532c963c9f7b42d7157e368ef17e.setIcon(icon_d9a5f61ea30f097a6cec971695712dfb);
+            
+    
+                marker_2e14cb9610e907034c08af18cb2b6ad8.setIcon(icon_c7849ac51cbbd14398a043dbc4d42ac6);
+            
+    
+                marker_8998edd401334d5ead12a61d0a4e8ae4.setIcon(icon_0e404a6f7e81cdb13d19cec74b5d484a);
+            
+    
+                marker_316cdb7f0151616010d0b109c849a93e.setIcon(icon_1c62078bb795dd6a8c7efdb08de4650f);
+            
+    
+            var marker_0d309bfb198e6245cca5b0a87f0d2a0d = L.marker(
+                [35.72662856, 139.3397919],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_922ce15371de9d744aa0c04b8c0db96e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_746f59a756a7b30286d525e74a944158 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_bb722d79c7cf0fd8ce1a2f1ac2f420a3 = $(`<div id="html_bb722d79c7cf0fd8ce1a2f1ac2f420a3" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>水を吸い込みやすい関東ローム層の土により、玉川上水の水が吸い込まれた「水喰土」の伝承が残る場所。</b><br>         <i>投稿者: かほ</i><br>         タグ: 玉川・神田上水     </div>     </div>`)[0];
+                popup_746f59a756a7b30286d525e74a944158.setContent(html_bb722d79c7cf0fd8ce1a2f1ac2f420a3);
+            
+        
+
+        marker_0d309bfb198e6245cca5b0a87f0d2a0d.bindPopup(popup_746f59a756a7b30286d525e74a944158)
+        ;
+
+        
+    
+    
+            marker_0d309bfb198e6245cca5b0a87f0d2a0d.bindTooltip(
+                `<div>
+                     水を吸い込みやすい関東ローム層...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0d309bfb198e6245cca5b0a87f0d2a0d.setIcon(icon_922ce15371de9d744aa0c04b8c0db96e);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+    
+            tile_layer_67b99eb91061e5c0e213c7c7a8f57888.addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+                marker_d992e3a576f98c3a0f5559bfc7c6d4b8.setIcon(icon_187162e39550c19ab10092964739d3da);
+            
+    
+                marker_e7856fd949bd4cf7f2fd4eff87933db6.setIcon(icon_4e52689f82a6d1400734832479343781);
+            
+    
+                marker_2044cdc3e8fffd305408d81b969151c5.setIcon(icon_ee2a5eaefa2fc9c780533c228c622aec);
+            
+    
+                marker_49906791cafcd40a9775db0c22235597.setIcon(icon_05ce27c9b183888ae1880f9deb72e7ec);
+            
+    
+                marker_2bd535a722e4756b17af130940bb777f.setIcon(icon_db561c4ed69e3b9802a4a4c4992295f5);
+            
+    
+                marker_f6d12e6b9e33cf4d4b85e41e8926c00f.setIcon(icon_3a16410fc6d7cc1b3f15090ba6eb06ae);
+            
+    
+                marker_86daed395cf29bed13a09ca0dade4685.setIcon(icon_be6dbcc6e92308deb87d780550584414);
+            
+    
+                marker_6d28d808dc0d252c8463d46fe778ea2b.setIcon(icon_a0f6b3dadfab63cbb3135a7e84d22684);
+            
+    
+                marker_898ec88f1588ff4539e5d8dfdaa1745e.setIcon(icon_da1f78dcf801d75cc6ce51e3d7614260);
+            
+    
+                marker_2644e8065f8bead5f3aee28a6a50c8d5.setIcon(icon_6dae426a3c10d9e98fac9a1ee6e654bf);
+            
+    
+                marker_e1b11419c5e1741cd6d13213fae5fa6d.setIcon(icon_a8b2039fe11df19e0cf8148c936d5093);
+            
+    
+                marker_4bfc2f9691867a5dfb55f206b0005097.setIcon(icon_0b44b8b919938816605fd3b10c32ee57);
+            
+    
+                marker_9ef6eb04e573374e6f6595cc716ddf74.setIcon(icon_9cdd2a6f05db570c08d9763e6e91e122);
+            
+    
+                marker_b01e0c8dea75ae41d231662b63053f8a.setIcon(icon_a4e106a71e06389cf6206fe6f648e007);
+            
+    
+                marker_5d467e86e5eb3a8486c442654f6a52a4.setIcon(icon_eaab10d0af92b759ab0f2c9d8c470971);
+            
+    
+                marker_8cf7dd5ce1f9e102f13795206347479b.setIcon(icon_6abbd76bab96e947c2e36aad79582704);
+            
+    
+                marker_4424a31c731db957df43a8f8e420eaef.setIcon(icon_fa9b83f50b4f2119d103691dff453696);
+            
+    
+                marker_2369d18101e92cdf1c062eaff4344b89.setIcon(icon_d1f442bc90435a94aab6d6ccde185d5a);
+            
+    
+                marker_772fa949a2e2e3634a2c0c2c7a25cce0.setIcon(icon_e1372136caf1e87701cd5d8f536d5664);
+            
+    
+                marker_6d8d7095729d272fc07c9ac57c213a35.setIcon(icon_0b027617ca5bbf63aad9e715dcc7483b);
+            
+    
+                marker_6ec277b541b9c7c853900f385cf0daa8.setIcon(icon_f36f445452ee97e928ec721cbfbd0a14);
+            
+    
+                marker_a1adc7c920914188d6e83e638c3b3226.setIcon(icon_88ad43c598a5a1097503d9ab63fe06c7);
+            
+    
+                marker_74b4d1419bc85b1f79123c25591f7cf3.setIcon(icon_868907fb98e8429de239653e8a716e60);
+            
+    
+                marker_5df8287d60a9fc9f7f7b5b0e3f30842b.setIcon(icon_3c18be90c232ee275bfe3a3297eb04df);
+            
+    
+                marker_0d544bbbc07f98af6b2adab5ccb31441.setIcon(icon_adead2798c42986026c55a150c473904);
+            
+    
+                marker_1f3d8ff25066f64ed820ab3da030850b.setIcon(icon_7358de639bf2472612c65ffb9d472eb6);
+            
+    
+                marker_4214f26c89703b0aa2eea5da1c2c8d62.setIcon(icon_97b19a6a46eb351b8e556e3f1c49e233);
+            
+    
+                marker_43e1bae9b082810b5a322a3c4b6d44be.setIcon(icon_eaa8da49e862ac92d8d50f08b56ee812);
+            
+    
+                marker_f5c3642e61f2c12d734568f2ae96659a.setIcon(icon_871db045cbc5d97b4d027ef508be0da4);
+            
+    
+                marker_04c0532c963c9f7b42d7157e368ef17e.setIcon(icon_d9a5f61ea30f097a6cec971695712dfb);
+            
+    
+                marker_2e14cb9610e907034c08af18cb2b6ad8.setIcon(icon_c7849ac51cbbd14398a043dbc4d42ac6);
+            
+    
+                marker_8998edd401334d5ead12a61d0a4e8ae4.setIcon(icon_0e404a6f7e81cdb13d19cec74b5d484a);
+            
+    
+                marker_316cdb7f0151616010d0b109c849a93e.setIcon(icon_1c62078bb795dd6a8c7efdb08de4650f);
+            
+    
+                marker_0d309bfb198e6245cca5b0a87f0d2a0d.setIcon(icon_922ce15371de9d744aa0c04b8c0db96e);
+            
+    
+            var marker_379e21e3cdb5dd25ef5834c219bcc5aa = L.marker(
+                [35.70109267, 139.5732777],
+                {
+}
+            ).addTo(map_c52c6dcfe12e92065158a357338e52f2);
+        
+    
+            var icon_e979f757b47080ac21bb72795356320a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e81f898b5dcb3957744274f7aca9c2c5 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_a7ec4b557e33dbd457fd3186b476aba9 = $(`<div id="html_a7ec4b557e33dbd457fd3186b476aba9" style="width: 100.0%; height: 100.0%;">     <div style='width: 280px'>         <b>神田上水の水源。昔は７つの井戸があり、徳川家康が鷹狩りのときにお茶をたてたので「お茶の水」と呼ばれている。</b><br>         <i>投稿者: かほ</i><br>         タグ: 玉川・神田上水     </div>     </div>`)[0];
+                popup_e81f898b5dcb3957744274f7aca9c2c5.setContent(html_a7ec4b557e33dbd457fd3186b476aba9);
+            
+        
+
+        marker_379e21e3cdb5dd25ef5834c219bcc5aa.bindPopup(popup_e81f898b5dcb3957744274f7aca9c2c5)
+        ;
+
+        
+    
+    
+            marker_379e21e3cdb5dd25ef5834c219bcc5aa.bindTooltip(
+                `<div>
+                     神田上水の水源。昔は７つの井戸...
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_379e21e3cdb5dd25ef5834c219bcc5aa.setIcon(icon_e979f757b47080ac21bb72795356320a);
+            
+    
+            map_c52c6dcfe12e92065158a357338e52f2.fitBounds(
+                [[35.68714, 139.82123], [35.68672, 139.82079], [35.68879, 139.81711], [35.70545, 139.72666], [35.72177, 139.72578], [35.71381, 139.7312], [35.16383753, 138.7099495], [35.70337057, 139.7606665], [35.70323553, 139.7602615], [35.70195179, 139.7565833], [35.70191505, 139.7570678], [35.68777307, 139.7161699], [35.68755988, 139.7150342], [35.86683821, 139.5542733], [35.83496621, 139.5800302], [35.83509895, 139.5804272], [35.82302511, 139.5749698], [35.82274148, 139.5753564], [35.82914646, 139.5801698], [35.83069648, 139.5796518], [35.8379519, 139.5828022], [35.8349981, 139.5793311], [35.0951, 138.4447], [37.0257489, 137.8705922], [36.5937, 137.4144], [37.0249, 137.5134], [37.0011, 137.4347], [37.0237, 137.5141], [37.0744, 138.0336], [35.8013862, 139.0515788], [35.75641696, 139.3083943], [35.75586242, 139.31032], [35.75515665, 139.3100405], [35.72662856, 139.3397919], [35.70109267, 139.5732777]],
+                {}
+            );
+        
+</script>
+</html>
